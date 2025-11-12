@@ -1,0 +1,342 @@
+[00:00:09.926] Server  LOG      ✓ Ready in 6.2s
+[00:00:13.003] Server  LOG      ○ Compiling / ...
+[00:00:16.040] Server  ERROR    ⨯ ./app/page.tsx:14:37
+Parsing ecmascript source code failed
+  12 |   ];
+  13 |
+> 14 |   const doubleNumbers = data.filter(())
+     |                                     ^^
+  15 |
+  16 |   return (
+  17 |     <div className="container mx-auto items-center">
+
+Parenthesized expression cannot be empty
+
+
+[00:00:18.969] Browser ERROR   uncaughtError: Error: ./app/page.tsx:14:37
+Parsing ecmascript source code failed
+  12 |   ];
+  13 |
+> 14 |   const doubleNumbers = data.filter(())
+     |                                     ^^
+  15 |
+  16 |   return (
+  17 |     <div className="container mx-auto items-center">
+
+Parenthesized expression cannot be empty
+
+
+[00:00:19.177] Browser ERROR   ./app/page.tsx:14:37
+Parsing ecmascript source code failed
+  12 |   ];
+  13 |
+> 14 |   const doubleNumbers = data.filter(())
+     |                                     ^^
+  15 |
+  16 |   return (
+  17 |     <div className="container mx-auto items-center">
+
+Parenthesized expression cannot be empty
+[00:00:19.491] Browser ERROR   ./app/page.tsx:14:37
+Parsing ecmascript source code failed
+  12 |   ];
+  13 |
+> 14 |   const doubleNumbers = data.filter(())
+     |                                     ^^
+  15 |
+  16 |   return (
+  17 |     <div className="container mx-auto items-center">
+
+Parenthesized expression cannot be empty
+[00:01:08.257] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:39.897] Server  LOG      ✓ Compiled in 15ms
+[00:01:52.091] Server  LOG      ✓ Compiled in 15ms
+[00:02:07.516] Server  LOG      ✓ Compiled in 14ms
+[00:02:19.631] Server  LOG      ✓ Compiled in 13ms
+[00:03:11.565] Server  LOG      ✓ Compiled in 13ms
+[00:03:17.896] Server  LOG      ✓ Compiled in 12ms
+[00:04:44.737] Server  LOG      ✓ Compiled in 22ms
+[00:05:03.350] Server  LOG      ✓ Compiled in 865ms
+[00:05:37.038] Server  LOG      ✓ Compiled in 12ms
+[00:10:29.357] Server  LOG      ✓ Compiled in 19ms
+[00:11:20.131] Server  LOG      ✓ Compiled in 22ms
+[00:11:32.707] Server  LOG      ✓ Compiled in 20ms
+[00:12:35.287] Server  LOG      ✓ Compiled in 16ms
+[00:12:51.718] Server  LOG      ✓ Compiled in 12ms
+[00:13:32.723] Server  LOG      ✓ Compiled in 22ms
+[00:22:19.344] Server  LOG      ✓ Compiled in 14ms
+[00:23:34.573] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:34.706] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__var..."
+-                           __processed_9aa43547-9263-4f1b-a8da-a505b2afcb40__="true"
+-                           bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWll..."
+                          >
+                  ...
+
+[00:24:03.488] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:24:03.702] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__var..."
+-                           __processed_bd515905-9351-4a0d-88ad-3d21339eeb62__="true"
+-                           bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWll..."
+                          >
+                  ...
+
+[00:24:17.964] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:24:18.108] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__var..."
+-                           __processed_2088316c-9ac6-4b43-a156-5f5ed9e2b7bc__="true"
+-                           bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWll..."
+                          >
+                  ...
+
+[00:25:34.629] Server  LOG      ✓ Compiled in 14ms
+[00:25:39.080] Browser LOG     icikiwir
+[00:25:40.247] Browser LOG     icikiwir
+[00:25:40.761] Browser LOG     icikiwir
+[00:25:43.345] Browser LOG     icikiwir
+[00:25:44.057] Browser LOG     icikiwir
+[00:25:49.886] Browser LOG     icikiwir
+[00:30:30.374] Server  LOG      ✓ Compiled in 358ms
+[00:30:34.182] Browser LOG     icikiwir
+[00:30:35.690] Browser LOG     icikiwir
+[00:30:36.404] Browser LOG     icikiwir
+[00:31:46.472] Server  LOG      ✓ Compiled in 14ms
+[00:31:48.981] Browser LOG     icikiwir
+[00:31:50.787] Browser LOG     icikiwir
+[00:32:43.577] Server  LOG      ✓ Compiled in 13ms
+[00:32:47.369] Browser LOG     icikiwir
+[00:32:49.115] Browser LOG     icikiwir
+[00:33:13.537] Server  LOG      ✓ Compiled in 13ms
+[00:33:17.147] Browser LOG     icikiwir
+[00:34:59.777] Server  LOG      ✓ Compiled in 13ms
+[00:35:25.075] Server  LOG      ✓ Compiled in 12ms
+[00:38:05.837] Server  LOG      ✓ Compiled in 13ms
+[00:40:40.236] Server  LOG      ✓ Compiled in 13ms
+[00:40:54.253] Server  LOG      ✓ Compiled in 12ms
+[00:59:58.195] Server  LOG      ✓ Compiled in 13ms
+[01:06:57.335] Server  LOG      ✓ Compiled in 46ms
+[01:07:13.778] Server  LOG      ✓ Compiled in 13ms
+[01:08:19.418] Server  LOG      ✓ Compiled in 13ms
+[01:09:14.734] Server  LOG      ✓ Compiled in 12ms
+[01:09:21.369] Server  LOG      ✓ Compiled in 18ms
+[01:09:29.637] Server  LOG      ✓ Compiled in 12ms
+[01:10:10.990] Server  LOG      ✓ Compiled in 58ms
+[01:10:52.787] Server  LOG      ✓ Compiled in 12ms
+[01:12:03.511] Server  LOG      ✓ Compiled in 13ms
+[01:14:29.514] Server  LOG      ✓ Compiled in 12ms
+[01:14:49.629] Server  LOG      ✓ Compiled in 13ms
+[01:14:55.019] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:14:55.206] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__var..."
+-                           __processed_9612d9e0-a50f-46ef-abc3-4fae9dad70d7__="true"
+-                           bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWll..."
+                          >
+                  ...
+
+[01:15:36.954] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:15:37.076] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__var..."
+-                           __processed_c75cf76b-0370-4832-bac5-f0be5a82892e__="true"
+-                           bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWll..."
+                          >
+                  ...
+
+[01:40:22.845] Server  LOG      ✓ Compiled in 40ms
+[01:43:44.045] Server  LOG      ✓ Compiled in 14ms
+[01:45:30.096] Server  LOG      ✓ Compiled in 13ms
+[01:45:30.143] Browser ERROR   A component is changing an uncontrolled input to be controlled. This is likely caused by the value changing from undefined to a defined value, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://react.dev/link/controlled-components
+[01:46:33.399] Browser ERROR   uncaughtError: ReferenceError: target is not defined
+[01:46:34.137] Browser ERROR   uncaughtError: ReferenceError: target is not defined
+[01:46:45.905] Server  LOG      ✓ Compiled in 13ms
+[01:51:11.604] Server  LOG      ✓ Compiled in 13ms
+[01:52:02.773] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:52:02.902] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__var..."
+-                           __processed_d4f413d1-2c2d-4a5f-95e5-5156d61cb807__="true"
+-                           bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWll..."
+                          >
+                  ...
+
+[01:53:02.362] Server  LOG      ✓ Compiled in 13ms
+[01:53:06.264] Browser ERROR   Received NaN for the `%s` attribute. If this is expected, cast the value to a string. value
+[01:56:34.022] Server  LOG      ✓ Compiled in 14ms
+[02:00:58.109] Server  LOG      ✓ Compiled in 13ms
+[02:01:08.717] Server  LOG      ✓ Compiled in 13ms
+[02:04:36.771] Server  LOG      ✓ Compiled in 16ms
+[02:04:53.959] Server  LOG      ✓ Compiled in 13ms
+[02:05:12.868] Server  LOG      ✓ Compiled in 13ms
+[02:08:21.044] Server  LOG      ✓ Compiled in 13ms
